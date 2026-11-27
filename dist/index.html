@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#172720"><title>Bir Saniye · Türkçe konuşma laboratuvarı</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="data.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+<header><div class="wrap mast"><a class="brand" href="#demo" aria-label="Bir Saniye, demo"><svg width="35" height="36" viewBox="0 0 35 36" aria-hidden="true"><g fill="currentColor"><rect x="1" y="13" width="4" height="11" rx="2"/><rect x="8" y="6" width="4" height="24" rx="2"/><rect x="15" y="2" width="4" height="32" rx="2"/><rect x="22" y="8" width="4" height="20" rx="2"/><rect x="29" y="14" width="4" height="8" rx="2"/></g></svg>Bir Saniye</a><nav aria-label="Sayfa"><a href="#demo">Dinleme odası</a><a href="#method">Yöntem</a></nav></div></header>
+<main class="wrap">
+  <section id="demo" aria-labelledby="headline">
+    <div class="hero"><div><p class="eyebrow">Türkçe konuşma laboratuvarı</p><h1 id="headline">Bir saniye<span>.</span></h1></div><p>Asistan konuşurken araya gir. Aynı sesi iki modelin nasıl duyduğunu karşılaştır.</p></div>
+    <div class="desk">
+      <aside><div class="sidehead"><h2>Kayıtlar</h2><span id="count"></span></div><div id="playlist"></div><p class="credit">Türkçe açık ses kayıtları<br><a href="https://huggingface.co/datasets/google/fleurs">Google FLEURS</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p></aside>
+      <section class="console" aria-labelledby="sample-title">
+        <div class="console-top"><p class="eyebrow">Dinleme odası</p><span id="mode"></span></div>
+        <h2 id="sample-title"></h2>
+        <div class="wavebox"><canvas id="wave" role="img" aria-label="Seçili kaydın dalga biçimi ve oynatma konumu"></canvas><div class="times"><span id="elapsed">00:00</span><span id="duration">–</span></div></div>
+        <p id="status" role="status" aria-live="polite"></p>
+        <div class="actions"><button id="start" class="primary">Görüşmeyi başlat</button><button id="interrupt" disabled>Araya gir</button><button id="listen" class="quiet">Kaydı dinle</button><button id="stop" class="quiet" disabled>Durdur</button></div>
+      </section>
+    </div>
+    <div class="measure"><div><span>Tarayıcıda kesinti</span><strong id="latency">–</strong></div><div><span>Small · GPU süresi</span><strong id="sTime">–</strong></div><div><span>Medium · GPU süresi</span><strong id="mTime">–</strong></div></div>
+  </section>
+  <section class="reading"><p class="eyebrow">Transkript karşılaştırması</p><h2>Modeller ne duydu?</h2><div class="twocol"><article><div class="row"><h3>Whisper Small</h3><span>İlk okuma</span></div><p id="sm"></p></article><article><div class="row"><h3>Whisper Medium</h3><span>İkinci okuma</span></div><p id="md"></p></article></div>
+    <div class="reference"><h3>Referans</h3><p id="ref"></p></div>
+    <div class="decision"><h3 id="decision-title"></h3><p id="reason"></p><p id="caption"></p><p id="critical"></p><button id="ask" class="light" hidden>Teyit sorusunu dinle</button></div>
+  </section>
+  <section id="method" class="method"><p class="eyebrow">Deney notları</p><h2>Ölçümler nasıl okunur?</h2><p id="source"></p><details><summary>Kesinti ölçümü</summary><p>“Araya gir” açık kaydı başlatır. Tarayıcı, sessiz kayıtların da duyulabilmesi için çalma düzeyini kaydın tepe genliğine göre ayarlar. Ardından 20 ms’lik ses karelerini inceler. Art arda üç karenin RMS düzeyi 0,012 eşiğini geçtiğinde karşılama sesine dur komutu gönderilir. Gösterilen süre ilk eşik geçişinden bu komuta kadardır. Hoparlörün fiziksel gecikmesi ölçümün dışında kalır. Enerji eşiği gürültüyü de konuşma sanabilir.</p></details><details><summary>Model süreleri ve ikinci okuma kararı</summary><p>Transkriptler önceden hesaplanmıştır. GPU süreleri, kayıtta ölçüm varsa gösterilir. Ayrılmış örneklerde Small’ın ortalama log olasılığı geliştirme eşiğinin altına düşerse Medium’un da süresi maliyete eklenir. Bu sinyal bir doğruluk yüzdesi değildir. Arşiv örnekleri için yönlendirme kararı kaydedilmemiştir.</p></details>
+    <section id="metrics" hidden><h3>Ayrılmış kayıtlardaki sonuçlar</h3><div class="scroll"><table><thead><tr><th>Yöntem</th><th>WER</th><th>CER</th><th>Toplam süre</th><th>Medium çağrısı</th></tr></thead><tbody id="results"></tbody></table></div></section>
+    <details><summary>Sayı teyidini dene</summary><p>Bu ayrı alıştırmada sıfır ile doksan dokuz arasında iki sayı yaz. Örneğin “on yedi” ile “17” aynı değerdir. Fark varsa asistan teyit ister. İki model aynı yanlış değeri verdiğinde bu kural hatayı yakalayamaz.</p><div class="inputs"><label>Small sayı değeri<input id="value1" type="text" value="on yedi"></label><label>Medium sayı değeri<input id="value2" type="text" value="18"></label><button class="light" id="tryRule">Kuralı dene</button></div><p id="ruleResult" role="status"></p></details>
+  </section>
+</main><footer><div class="wrap"><b>Bir Saniye</b><span id="attr"></span></div></footer>
+</body></html>

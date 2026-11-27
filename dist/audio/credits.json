@@ -1,0 +1,44 @@
+{
+  "original_dataset": "https://huggingface.co/datasets/google/fleurs",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "credit": "Google FLEURS. Conneau et al., FLEURS: Few-shot Learning Evaluation of Universal Representations of Speech (2022). Turkish read speech (tr_tr), test split.",
+  "audio_rehost": "https://huggingface.co/datasets/freyavoice/fleurs-tr-test",
+  "changes": "Hugging Face viewer float WAV converted to mono 16 kHz PCM16. No time edits.",
+  "model_provenance": "Earlier notebook using openai-whisper Small / Medium; fp16=False, language=tr. Default decoding unspecified in both baseline calls. Text from cells 22, 34 and 39 was normalized by the original notebook; sample 1 Small is verbatim from cell 10. Modern raw references are from the public FLEURS copy. Each matched by position and normalized reference; example 1 audio additionally matches the embedded waveform. No historical per-record confidences or times.",
+  "archive_sha256": "148727f936c32b25bf08f541a8ec685a545c81f396536d6f18a620698847089f",
+  "recordings": [
+    {
+      "row_index": 1,
+      "file": "10002518854052673247.wav",
+      "sentence_id": 1660,
+      "sample_count": 197760,
+      "source_viewer": "https://datasets-server.huggingface.co/rows?dataset=freyavoice%2Ffleurs-tr-test&config=default&split=test&offset=1&length=1",
+      "source_audio_sha256": "8d49d9d174794b25da72852685120ff5dd1d7319ca629256fafd1e25c635fc9a",
+      "distribution_audio_sha256": "c44e5f0d2e147256557b80615bdeb1dcd65edf05c8dba3fe091a687593759a5b",
+      "archive_small_output_cell_zero_based": 22,
+      "archive_medium_output_cell_zero_based": 34
+    },
+    {
+      "row_index": 4,
+      "file": "101089684978402857.wav",
+      "sentence_id": 1689,
+      "sample_count": 253440,
+      "source_viewer": "https://datasets-server.huggingface.co/rows?dataset=freyavoice%2Ffleurs-tr-test&config=default&split=test&offset=4&length=1",
+      "source_audio_sha256": "be09d0e727f1fef777e542902f10798d43e468359015af7e02bccde8f9e4e1a9",
+      "distribution_audio_sha256": "3133070052838b0676b6d64012d6b8780300f35362c09728115e569d243a959a",
+      "archive_small_output_cell_zero_based": 22,
+      "archive_medium_output_cell_zero_based": 39
+    },
+    {
+      "row_index": 0,
+      "file": "10000377651956138413.wav",
+      "sentence_id": 2004,
+      "sample_count": 226560,
+      "source_viewer": "https://datasets-server.huggingface.co/rows?dataset=freyavoice%2Ffleurs-tr-test&config=default&split=test&offset=0&length=1",
+      "source_audio_sha256": "e2efd9f3ce2fcc9e191126dcded8e674233a9ce83a9c2132541700e8f1bd57c3",
+      "distribution_audio_sha256": "bee83b904f9c506159b0d026b66e7372839b63bc76591341c62ea73601d3dd31",
+      "archive_small_output_cell_zero_based": 10,
+      "archive_medium_output_cell_zero_based": null
+    }
+  ]
+}

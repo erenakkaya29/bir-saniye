@@ -1,0 +1,730 @@
+{
+  "dataset": "google/fleurs",
+  "revision": "70bb2e84b976b7e960aa89f1c648e09c59f894dd",
+  "config": "tr_tr",
+  "source_split": "validation",
+  "seed": 42,
+  "n": 80,
+  "rows": [
+    {
+      "id": "tr-274",
+      "index": 274,
+      "file": "7136400845172298547.wav",
+      "group": 1537,
+      "samples": 175680,
+      "reference": "Piramitleri karanlıkta görebilir ve gösteri başlamadan önce onları sessizce izleyebilirsiniz.",
+      "split": "dev"
+    },
+    {
+      "id": "tr-008",
+      "index": 8,
+      "file": "10181952646791408076.wav",
+      "group": 1608,
+      "samples": 245760,
+      "reference": "Kız kardeşimi ve arkadaşını kaybettim. Yolda, insanların üzerlerinden atlayıp itip kaktığı tekerlekli sandalyeli iki engelli vardı.\" dedi Armand Versace.",
+      "split": "dev"
+    },
+    {
+      "id": "tr-291",
+      "index": 291,
+      "file": "8230875548970829280.wav",
+      "group": 1561,
+      "samples": 100800,
+      "reference": "Çoğu semte rahat ve sağlam olan küçük Japon minibüsleriyle ulaşım sağlanır.",
+      "split": "dev"
+    },
+    {
+      "id": "tr-177",
+      "index": 177,
+      "file": "2283174800734568885.wav",
+      "group": 1548,
+      "samples": 209280,
+      "reference": "Binlerce kilometre uzağınızda yaşayan birisini aradığınız zaman bir uyduyu araç olarak kullanmış oluyorsunuz.",
+      "split": "dev"
+    },
+    {
+      "id": "tr-163",
+      "index": 163,
+      "file": "17796961348158723577.wav",
+      "group": 1538,
+      "samples": 230400,
+      "reference": "Point Marlon ve Fairmont arasındaki arazi, sık sık tenha, geri kalmış bölgelerden geçen Buffalo-Pittsburgh Otoyolu'nun en zorlu sürüş koşullarını sunuyor.",
+      "split": "dev"
+    },
+    {
+      "id": "tr-262",
+      "index": 262,
+      "file": "6404128251673014785.wav",
+      "group": 1639,
+      "samples": 195840,
+      "reference": "En eleştirel kitle genelde öğrenciler olduğundan blog yazarları eleştiriden kaçınmak için yazısını geliştirmeye çalışır.",
+      "split": "dev"
+    },
+    {
+      "id": "tr-172",
+      "index": 172,
+      "file": "18347331502335872486.wav",
+      "group": 1576,
+      "samples": 190080,
+      "reference": "Bir kursta normalde burada tartışılan tüm konular, çoğunlukla pratik deneyimle ve çok daha ayrıntılı olarak anlatılır.",
+      "split": "dev"
+    },
+    {
+      "id": "tr-176",
+      "index": 176,
+      "file": "2269599128919412614.wav",
+      "group": 1575,
+      "samples": 266880,
+      "reference": "İsrail, anlaşmanın imzalanmasının ardından on yıl boyunca vadide askerlerin bulunmasını talep ederken Filistin bu koşulun yalnızca beş yılla sınırlandırılmasını kabul ediyor.",
+      "split": "dev"
+    },
+    {
+      "id": "tr-289",
+      "index": 289,
+      "file": "8106598958177798581.wav",
+      "group": 1577,
+      "samples": 85440,
+      "reference": "Bu bana mantıklı gelmedi. Kesinlikle adil olmadığını düşünüyorum.",
+      "split": "dev"
+    },
+    {
+      "id": "tr-317",
+      "index": 317,
+      "file": "9130258048888640930.wav",
+      "group": 1641,
+      "samples": 154560,
+      "reference": "Fakat ormanlar sadece mangrov bataklıkları değildir - Ganj ovasını bir zamanlar kaplayan büyük ormanların kalan son parçalarını da içerirler.",
+      "split": "dev"
+    },
+    {
+      "id": "tr-320",
+      "index": 320,
+      "file": "9195934346283122865.wav",
+      "group": 1572,
+      "samples": 168960,
+      "reference": "Hükumet binalarının çevresinde üç bomba daha iki saat içerisinde patladı.",
+      "split": "dev"
+    },
+    {
+      "id": "tr-182",
+      "index": 182,
+      "file": "2463683825531334494.wav",
+      "group": 1524,
+      "samples": 287040,
+      "reference": "Metrik sistemin kullanılması, mutlakiyetçilikten cumhuriyetçiliğe geçiş, milliyetçilik ve ülkenin tek bir hükümdara değil halka ait olduğu inancı gibi pek çok sosyal ve politik etki var.",
+      "split": "dev"
+    },
+    {
+      "id": "tr-040",
+      "index": 40,
+      "file": "11965110121746871066.wav",
+      "group": 1528,
+      "samples": 99840,
+      "reference": "Bazı festivaller küçük çocuklu aileler için özel kamp alanlarına sahiptir.",
+      "split": "dev"
+    },
+    {
+      "id": "tr-006",
+      "index": 6,
+      "file": "10141529968926149771.wav",
+      "group": 1590,
+      "samples": 246720,
+      "reference": "Başlıca yerel birası 'Number One'dır. Çok karmaşık bir bira olmasa da hoş ve ferahlatıcıdır. Diğer yerel birasının adı da \"Manta\"dır.",
+      "split": "dev"
+    },
+    {
+      "id": "tr-002",
+      "index": 2,
+      "file": "10013862322662606214.wav",
+      "group": 1578,
+      "samples": 144960,
+      "reference": "Sonra, Lakkha Singh bhajans'ın söylenmesinde liderliği ele aldı.",
+      "split": "dev"
+    },
+    {
+      "id": "tr-228",
+      "index": 228,
+      "file": "4891306666464247536.wav",
+      "group": 1583,
+      "samples": 234240,
+      "reference": "Doğum kontrol hapının tıbbi bir gereklilik olarak görülmesi için hem kadın hem de erkekler tarafından kendisine iletilen çok sayıda olumlu yorum ve destek nedeniyle bu çıkarıma ulaştı.",
+      "split": "dev"
+    },
+    {
+      "id": "tr-308",
+      "index": 308,
+      "file": "8803449599888138320.wav",
+      "group": 1659,
+      "samples": 159360,
+      "reference": "Bilim insanları, çarpışmanın çok büyük bir patlamaya neden olduğunu söylüyorlar.",
+      "split": "dev"
+    },
+    {
+      "id": "tr-193",
+      "index": 193,
+      "file": "3127571050549003755.wav",
+      "group": 1648,
+      "samples": 153600,
+      "reference": "Kenan diyarında büyük ormanlar yoktu, bu sebeple odun aşırı derecede pahalıydı.",
+      "split": "dev"
+    },
+    {
+      "id": "tr-314",
+      "index": 314,
+      "file": "9116109069314342768.wav",
+      "group": 1522,
+      "samples": 271680,
+      "reference": "Teknoloji, çözümü sanal bir tur sunarak getirir. Öğrenciler müzedeki yapıları inceleyebilir, bir akvaryumu ziyaret edebilir veya sınıfta otururken güzel sanat eserlerinin büyüsüne kapılabilir.",
+      "split": "dev"
+    },
+    {
+      "id": "tr-282",
+      "index": 282,
+      "file": "7602548910737843669.wav",
+      "group": 1517,
+      "samples": 213120,
+      "reference": "Yapay zeka araştırmaları, akıllı davranış gerektiren görevlerin otomatikleştirilmesini sağlayacak robotlar geliştirmeyi içerir.",
+      "split": "dev"
+    },
+    {
+      "id": "tr-052",
+      "index": 52,
+      "file": "12467463353432503294.wav",
+      "group": 1640,
+      "samples": 193920,
+      "reference": "Buzlanmış ve karlı yollarda sürtünme oldukça düşüktür ve kuru asfalt üzerindeymiş gibi araç sürmeniz mümkün değildir.",
+      "split": "dev"
+    },
+    {
+      "id": "tr-230",
+      "index": 230,
+      "file": "4944457353654254034.wav",
+      "group": 1530,
+      "samples": 120000,
+      "reference": "Salı günü kesilmesi planlanıyordu ama olağanüstü hal mahkemesi kararıyla kurtarıldı.",
+      "split": "dev"
+    },
+    {
+      "id": "tr-178",
+      "index": 178,
+      "file": "229512498445828201.wav",
+      "group": 1596,
+      "samples": 105600,
+      "reference": "Doğa bilimciler ve filozoflar klasik metinlere ve özellikle Latince Kutsal Kitap'a odaklandılar.",
+      "split": "dev"
+    },
+    {
+      "id": "tr-290",
+      "index": 290,
+      "file": "8119357557852589985.wav",
+      "group": 1605,
+      "samples": 168000,
+      "reference": "Anakaraya olan uzaklıktan dolayı memeliler yolculuğa çıkamadılar, bu da dev kaplumbağayı Galapagos'ta otlayan ana hayvan haline getirdi.",
+      "split": "dev"
+    },
+    {
+      "id": "tr-059",
+      "index": 59,
+      "file": "12851978157302391969.wav",
+      "group": 1601,
+      "samples": 317760,
+      "reference": "Bilim insanları, ocelotların, diğer hayvanları yerin neresinde olduklarını sezerek, koklayarak yemek (avlamak) için takip ettiklerini ve bulduklarını düşünüyor.",
+      "split": "dev"
+    },
+    {
+      "id": "tr-074",
+      "index": 74,
+      "file": "13552806416594673018.wav",
+      "group": 1588,
+      "samples": 179520,
+      "reference": "Polise göre, fotoğrafçıya çarpan aracın şoförünün cezai kovuşturma ile yüzyüze gelme ihtimali düşük.",
+      "split": "dev"
+    },
+    {
+      "id": "tr-212",
+      "index": 212,
+      "file": "4090397985912870782.wav",
+      "group": 1626,
+      "samples": 256320,
+      "reference": "Olimpiyat altın madalya sahibinin 100m ve 200m serbest stil ve İngiliz Milletler Topluluğu Oyunlarında üç bayrak yarışında yüzmesi gerekiyordu fakat şikayetlerinden dolayı zindeliği şüphe altında.",
+      "split": "dev"
+    },
+    {
+      "id": "tr-278",
+      "index": 278,
+      "file": "7476284466007629065.wav",
+      "group": 1656,
+      "samples": 123840,
+      "reference": "Polis, cesedin yaklaşık bir gündür orada bulunduğunu söyledi.",
+      "split": "dev"
+    },
+    {
+      "id": "tr-239",
+      "index": 239,
+      "file": "5537691397749371625.wav",
+      "group": 1643,
+      "samples": 243840,
+      "reference": "Park, 19.500 km²'lik alanı içerir ve her biri farklı bir vahşi hayata destek veren farklı 14 ekobölgeye ayrılmıştır.",
+      "split": "dev"
+    },
+    {
+      "id": "tr-319",
+      "index": 319,
+      "file": "9162522015847270380.wav",
+      "group": 1631,
+      "samples": 202560,
+      "reference": "Yeni Krallıktaki antik Mısırlılar seleflerinin bıraktıkları anıtlara hayret içerisinde bakarlardı ve bu anıtlar o zamanlar bin yıldan daha eskiydi.",
+      "split": "dev"
+    },
+    {
+      "id": "tr-305",
+      "index": 305,
+      "file": "8697629796275106257.wav",
+      "group": 1619,
+      "samples": 200640,
+      "reference": "Ancak işaretlerin çoğu, yasalara göre ilk resmi dil olarak belirlendiği için yalnızca Katalancadır.",
+      "split": "dev"
+    },
+    {
+      "id": "tr-136",
+      "index": 136,
+      "file": "1633241876059260455.wav",
+      "group": 1652,
+      "samples": 101760,
+      "reference": "Moldova'daki temel inanç Ortodoks Hristiyanlığıdır.",
+      "split": "dev"
+    },
+    {
+      "id": "tr-045",
+      "index": 45,
+      "file": "12261881620350619329.wav",
+      "group": 1593,
+      "samples": 159360,
+      "reference": "Sonuç olarak, ağaçtan yapılmış tekerleklerin yerini demir tekerlekler aldı. 1767'de, tamamen demirden yapılma ilk raylar kullanıma sokuldu.",
+      "split": "dev"
+    },
+    {
+      "id": "tr-004",
+      "index": 4,
+      "file": "10037968623013233667.wav",
+      "group": 1613,
+      "samples": 244800,
+      "reference": "Bazı eyerler, özellikle de İngiliz eyerleri, düşmekte olan bir binicinin geriye çekmesiyle üzengi derisinin eyerden düşmesine izin veren güvenlik çubukları bulunur.",
+      "split": "dev"
+    },
+    {
+      "id": "tr-114",
+      "index": 114,
+      "file": "15092340905476922678.wav",
+      "group": 1523,
+      "samples": 216000,
+      "reference": "Son skor tek puan farklı bir galibiyetti. 21-20 ile All Blacks'in 15 maçlık galibiyet serisi sonlanmış oldu.",
+      "split": "dev"
+    },
+    {
+      "id": "tr-167",
+      "index": 167,
+      "file": "18011860952469848781.wav",
+      "group": 1563,
+      "samples": 168000,
+      "reference": "Bunun genç bir dinozorun kuyruğu olmasına rağmen araştırmacılar, örneğin bir civciv tüyünü değil yetişkin tüylerini işaret ettiğini iddia etti.",
+      "split": "dev"
+    },
+    {
+      "id": "tr-222",
+      "index": 222,
+      "file": "451229916077102086.wav",
+      "group": 1552,
+      "samples": 139200,
+      "reference": "Çizim analizinin sonucu halka açık bir web sitesinde yayınlanacaktır.",
+      "split": "dev"
+    },
+    {
+      "id": "tr-139",
+      "index": 139,
+      "file": "16464682280030646826.wav",
+      "group": 1554,
+      "samples": 169920,
+      "reference": "WiFi ile çalışan bir kapı zili yaptığını söyledi.",
+      "split": "dev"
+    },
+    {
+      "id": "tr-133",
+      "index": 133,
+      "file": "16101306296208946256.wav",
+      "group": 1535,
+      "samples": 228480,
+      "reference": "Hava trafik kontrolcülerinin uçakları daha hassas bir şekilde saptamasına ve pilotlara daha doğru bilgi vermesine olanak tanımak için eski yer radarı tabanlı teknolojinin aksine uydu tabanlı teknolojiyi kullanır.",
+      "split": "dev"
+    },
+    {
+      "id": "tr-135",
+      "index": 135,
+      "file": "16318692420109807322.wav",
+      "group": 1586,
+      "samples": 153600,
+      "reference": "İlki Slalom yarıştı ve ilkinde yarışı tamamlayamadı. 116 yarışmacının 36'sı aynı kaderi paylaştı.",
+      "split": "dev"
+    },
+    {
+      "id": "tr-199",
+      "index": 199,
+      "file": "3453892295047654520.wav",
+      "group": 1658,
+      "samples": 130560,
+      "reference": "Günde sadece on sekiz tane madalya alınma imkanı olduğu için birkaç ülke madalya sahnesine çıkmayı başaramadı.",
+      "split": "holdout"
+    },
+    {
+      "id": "tr-256",
+      "index": 256,
+      "file": "602812882332095246.wav",
+      "group": 1657,
+      "samples": 120000,
+      "reference": "Herhangi bir değişiklik veya talep, doğrudan otele değil, önce seyahat acentesine iletilmelidir.",
+      "split": "holdout"
+    },
+    {
+      "id": "tr-223",
+      "index": 223,
+      "file": "4598680140928387244.wav",
+      "group": 1629,
+      "samples": 232320,
+      "reference": "Bazı raporlarda resmi ölü sayısını sekiz olduğu belirtiliyor, resmi raporlar da 30 kişinin yaralandığını doğruluyor fakat kesin sayılar henüz bilinmiyor.",
+      "split": "holdout"
+    },
+    {
+      "id": "tr-077",
+      "index": 77,
+      "file": "13613020886228777864.wav",
+      "group": 1598,
+      "samples": 137280,
+      "reference": "Araba çarptığında evde üç kişi vardı, ancak hiçbiri zarar görmedi.",
+      "split": "holdout"
+    },
+    {
+      "id": "tr-247",
+      "index": 247,
+      "file": "5699605638396869774.wav",
+      "group": 1584,
+      "samples": 179520,
+      "reference": "Bişkek sokaklarında güvenlik güçleri bulunmadığı için, geniş çaplı yağmanın gece boyunca devam ettiği bildirildi.",
+      "split": "holdout"
+    },
+    {
+      "id": "tr-120",
+      "index": 120,
+      "file": "15432270443356594484.wav",
+      "group": 1625,
+      "samples": 182400,
+      "reference": "Ülkenin dört bir yanından gelen ünlü şarkıcılar, bhajan veya ilahileri Shri Shyam'a sundu.",
+      "split": "holdout"
+    },
+    {
+      "id": "tr-227",
+      "index": 227,
+      "file": "4878026337002073564.wav",
+      "group": 1539,
+      "samples": 232320,
+      "reference": "Bir alt kültürün mensupları, o kültürün bir parçası olduklarını çoğu zaman moda, tavır ve argoyu içeren farklı ve sembolik bir tarz kullanarak ifade eder.",
+      "split": "holdout"
+    },
+    {
+      "id": "tr-063",
+      "index": 63,
+      "file": "1308243814111310642.wav",
+      "group": 1616,
+      "samples": 179520,
+      "reference": "Bilim, bu devasa karbon ekonomisinin, son iki milyon yıldır insan evrimini destekleyen istikrarlı biyosfer durumunu bozduğunu gösteriyor.",
+      "split": "holdout"
+    },
+    {
+      "id": "tr-097",
+      "index": 97,
+      "file": "14448311006904459200.wav",
+      "group": 1647,
+      "samples": 151680,
+      "reference": "İleri sürülen fikirler, başka yerlerdeki daha ayrıntılı bilgilere nazaran çoğunlukla üstünkörü, genel ve fazla basitleştirilmiştir.",
+      "split": "holdout"
+    },
+    {
+      "id": "tr-272",
+      "index": 272,
+      "file": "68712736132963848.wav",
+      "group": 1519,
+      "samples": 204480,
+      "reference": "Çoğunlukla boş yıl için yurt dışında bir kursa kayıt yaptırmak aslında kendi ülkenizde yüksek öğrenime geri dönme şansınızı artırabilir.",
+      "split": "holdout"
+    },
+    {
+      "id": "tr-112",
+      "index": 112,
+      "file": "15010126615656199502.wav",
+      "group": 1635,
+      "samples": 238080,
+      "reference": "Çevreye karşı daha duyarlı yaşamaya başlayabilir, çevrecilik hareketlerine katılabilir, hatta geleceğin sorunlarını biraz olsun azaltabilmek için aktivist bile olabiliriz.",
+      "split": "holdout"
+    },
+    {
+      "id": "tr-142",
+      "index": 142,
+      "file": "1675227057965267819.wav",
+      "group": 1555,
+      "samples": 210240,
+      "reference": "Kilise bahçesinde birkaç mezarın üzerinde mermerden yapılmış ilginç güvercinlerin heykelleri var.",
+      "split": "holdout"
+    },
+    {
+      "id": "tr-092",
+      "index": 92,
+      "file": "14224627544840650435.wav",
+      "group": 1520,
+      "samples": 300480,
+      "reference": "2010 federal seçimlerinden önce 1.400 kişiyle yapılan ankete göre Avustralya'nın cumhuriyet olmasına karşı çıkanların sayısı 2008'den bu yana yüzde 8 oranında arttı.",
+      "split": "holdout"
+    },
+    {
+      "id": "tr-089",
+      "index": 89,
+      "file": "14194596607432834008.wav",
+      "group": 1514,
+      "samples": 180480,
+      "reference": "Yaralılar hastaneye nakledildikten sonra kavga sona erdiğinde, kalan diğer mahkumlardan yaklaşık 40 tanesi avluda kaldı ve hücrelerine dönmeyi reddetti.",
+      "split": "holdout"
+    },
+    {
+      "id": "tr-030",
+      "index": 30,
+      "file": "11515235120262936507.wav",
+      "group": 1655,
+      "samples": 192000,
+      "reference": "Mesela, “öğrenme” ve “sosyalleşme”, İnternet kullanımı için önemli motivasyonlar olarak tavsiye edilmektedir (James ve diğerleri, 1995).",
+      "split": "holdout"
+    },
+    {
+      "id": "tr-126",
+      "index": 126,
+      "file": "15832376471551201737.wav",
+      "group": 1597,
+      "samples": 190080,
+      "reference": "FIC West mağazasının karşısındaki Stanley'de bulunan adaların tek bankasında döviz bozdura bilirsiniz.",
+      "split": "holdout"
+    },
+    {
+      "id": "tr-303",
+      "index": 303,
+      "file": "8625762274055364674.wav",
+      "group": 1510,
+      "samples": 200640,
+      "reference": "BM ayriyeten, küresel ısınmadan etkilenen ülkelerin, küresel ısınmanın etkileriyle baş etmelerine yardımcı olacak bir fonu tamamlamayı ümit ediyor.",
+      "split": "holdout"
+    },
+    {
+      "id": "tr-246",
+      "index": 246,
+      "file": "5675146529040538129.wav",
+      "group": 1544,
+      "samples": 263040,
+      "reference": "Uçmayı başaran ilk hayvanlar böceklerdi. Uçma kabiliyetleri, düşmanlardan daha kolay kurtulmalarına, yiyecekleri ve eşlerini daha kolay bir şekilde az çaba harcayarak bulmalarına yardımcı oldu.",
+      "split": "holdout"
+    },
+    {
+      "id": "tr-306",
+      "index": 306,
+      "file": "8761982220383253676.wav",
+      "group": 1606,
+      "samples": 169920,
+      "reference": "Portekizliler onu yıktılar ve Casa Branca adıyla yeniden inşa ettiler, ancak 1755'teki bir depremden sonra onu terk ettiler.",
+      "split": "holdout"
+    },
+    {
+      "id": "tr-078",
+      "index": 78,
+      "file": "13617086170080630587.wav",
+      "group": 1559,
+      "samples": 149760,
+      "reference": "İtalyanca diğer dillere nazaran daha kolaydır çünkü İtalyanca'da çoğu kelime aynen yazıldığı gibi telaffuz edilir.",
+      "split": "holdout"
+    },
+    {
+      "id": "tr-238",
+      "index": 238,
+      "file": "5353285794167481247.wav",
+      "group": 1570,
+      "samples": 96960,
+      "reference": "Vergi kanunlarını ve eyaletler arası tariflere geçersiz kılma yetkisi de yoktu.",
+      "split": "holdout"
+    },
+    {
+      "id": "tr-137",
+      "index": 137,
+      "file": "16340133211869957083.wav",
+      "group": 1545,
+      "samples": 167040,
+      "reference": "Köri, içerdiği sıvı miktarına göre \"kuru\" veya \"ıslak\" olarak adlandırılabilir.",
+      "split": "holdout"
+    },
+    {
+      "id": "tr-266",
+      "index": 266,
+      "file": "6705349600925373540.wav",
+      "group": 1547,
+      "samples": 268800,
+      "reference": "NHK ayrıca Niigata ilinde bulunan Kashiwazaki Kariwa nükleer santralinin olağan surette faaliyette bulunduğunu belirtti.",
+      "split": "holdout"
+    },
+    {
+      "id": "tr-260",
+      "index": 260,
+      "file": "628215705310588640.wav",
+      "group": 1622,
+      "samples": 150720,
+      "reference": "ABD Başkanı George W. Bush, açıklamayı olumlu karşıladı.",
+      "split": "holdout"
+    },
+    {
+      "id": "tr-061",
+      "index": 61,
+      "file": "12914183998036387475.wav",
+      "group": 1566,
+      "samples": 206400,
+      "reference": "Ürünlerimizin yüzde seksenlik bir bölümü Orta Amerika ülkelerindeki oranlar üzerinden vergilendirildi.",
+      "split": "holdout"
+    },
+    {
+      "id": "tr-082",
+      "index": 82,
+      "file": "13755768429520087113.wav",
+      "group": 1599,
+      "samples": 98880,
+      "reference": "Orijinal popülasyon hiç değişmedi. Hala öncekiyle aynı adaptasyonlara ihtiyaçları var.",
+      "split": "holdout"
+    },
+    {
+      "id": "tr-028",
+      "index": 28,
+      "file": "11377958266948174551.wav",
+      "group": 1553,
+      "samples": 178560,
+      "reference": "Noel, Hristiyanlığın en mühim bayramlarından biridir ve İsa'nın doğum günü olarak kutlanır.",
+      "split": "holdout"
+    },
+    {
+      "id": "tr-307",
+      "index": 307,
+      "file": "8776016013578485975.wav",
+      "group": 1651,
+      "samples": 166080,
+      "reference": "Boş bir yıl planlayanlar için giderek daha popüler olan bir seçenek seyahat etmek ve öğrenmektir.",
+      "split": "holdout"
+    },
+    {
+      "id": "tr-219",
+      "index": 219,
+      "file": "4409829466700993562.wav",
+      "group": 1527,
+      "samples": 313920,
+      "reference": "Polonya erkekler görme engelli kayakçısı Maciej Krezel ve rehber Anna Ogarzynska, Super-G.'yi on üçüncü olarak bitirdi. Güney Koreli Jong Seork Park, Super-G. erkekler oturan kategorisini yirmi dördüncü olarak bitirdi.",
+      "split": "holdout"
+    },
+    {
+      "id": "tr-300",
+      "index": 300,
+      "file": "8506089976249605343.wav",
+      "group": 1573,
+      "samples": 236160,
+      "reference": "Telefon araması yapabilmek için uyduyu açıkça görebilmeniz, bunun için de açık havada bulunmanız gerektiğinden uydu telefonu çoğu zaman cep telefonunun yerine geçmez.",
+      "split": "holdout"
+    },
+    {
+      "id": "tr-079",
+      "index": 79,
+      "file": "13632490477338165461.wav",
+      "group": 1562,
+      "samples": 175680,
+      "reference": "Bu yaygın bir uygulama haline geldi, ancak demir vagonların ahşap tekerleklerinde daha fazla aşınmaya neden oldu.",
+      "split": "holdout"
+    },
+    {
+      "id": "tr-171",
+      "index": 171,
+      "file": "18335852630817656039.wav",
+      "group": 1582,
+      "samples": 146880,
+      "reference": "İbrani ailesinin yaşamının çoğu açık havada geçiyordu.",
+      "split": "holdout"
+    },
+    {
+      "id": "tr-066",
+      "index": 66,
+      "file": "13246280565991969707.wav",
+      "group": 1627,
+      "samples": 131520,
+      "reference": "Antik Roma yemekleri, sonraki yüzyıllarda Amerika veya Asya'dan Avrupa'ya gelen yiyecekleri içermiş olamaz.",
+      "split": "holdout"
+    },
+    {
+      "id": "tr-031",
+      "index": 31,
+      "file": "11648020162346735963.wav",
+      "group": 1585,
+      "samples": 210240,
+      "reference": "Zamanla, yeni nüfus yeni çevresine uyum sağlamaya başladıkça diğer popülasyondan gittikçe daha farklı görünmeye başlarlar.",
+      "split": "holdout"
+    },
+    {
+      "id": "tr-083",
+      "index": 83,
+      "file": "13779387979807046526.wav",
+      "group": 1512,
+      "samples": 264960,
+      "reference": "Bu yeni ortam farklı kaynaklara ve farklı rakiplere sahiptir, yani yeni nüfus, daha önce ihtiyaç duymuş olduklarından daha güçlü bir rakip olmak için farklı özelliklere ya da adaptasyonlara ihtiyaç duyacaktır.",
+      "split": "holdout"
+    },
+    {
+      "id": "tr-190",
+      "index": 190,
+      "file": "280174245862562721.wav",
+      "group": 1533,
+      "samples": 182400,
+      "reference": "Birçok yaygın biçim (örneğin APS biçim ailesi) bu en-boy oranına eşittir veya çok yakındır.",
+      "split": "holdout"
+    },
+    {
+      "id": "tr-217",
+      "index": 217,
+      "file": "4289099610601967960.wav",
+      "group": 1632,
+      "samples": 262080,
+      "reference": "Kadınlar, kültürel farklılıkların taciz olarak addedecekleri şeylerle sonuçlanabileceğini ve takip edilmelerinin, kollarından tutulmalarının vb. alışılmamış olmadığını fark etmelidir.",
+      "split": "holdout"
+    },
+    {
+      "id": "tr-197",
+      "index": 197,
+      "file": "3360649537627334769.wav",
+      "group": 1531,
+      "samples": 104640,
+      "reference": "Doğu Afrika Adaları, Hint Okyanusu'nda, doğu Afrika açıklarında yer alır.",
+      "split": "holdout"
+    },
+    {
+      "id": "tr-022",
+      "index": 22,
+      "file": "1120218841395403105.wav",
+      "group": 1542,
+      "samples": 217920,
+      "reference": "Bush'un sözcüsü Gordon Johndroe Kuzey Kore'nin bu vaadini \"Kore yarımadasında kanıtlanabilir nükleer silahsızlandırmayı sağlama yolunda büyük bir adım\" olarak niteledi.",
+      "split": "holdout"
+    },
+    {
+      "id": "tr-313",
+      "index": 313,
+      "file": "910452159945677762.wav",
+      "group": 1549,
+      "samples": 184320,
+      "reference": "Söz konusu tezler, bireylerin, yetişkin oldukları döneme kadar olgunlaşırken, içselleştirilen belirli gereksinim ve/veya istekleri bulunduğunu ortaya koymaktadır.",
+      "split": "holdout"
+    }
+  ]
+}
