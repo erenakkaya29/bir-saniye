@@ -23,3 +23,9 @@ jobs:
       - name: Deploy demo
         id: deploy
         uses: actions/deploy-pages@v4
+      - name: Verify the visitor experience
+        env:
+          DEMO_URL: ${{ steps.deploy.outputs.page_url }}
+        run: |
+          python -m pip install selenium
+          python tests/check_live_page.py "$DEMO_URL"
